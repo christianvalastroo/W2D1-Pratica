@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: rgb(14, 14, 14);
+}
+
+.card {
+    position: relative;
+    width: 400px;
+    height: 450px;
+    border-radius: 23px;
+    overflow: visible;
+    box-shadow: 0px 3px 30px green;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.buttonUp {
+    position: absolute;
+    top: -58px;
+    right: 20px;
+    background: red;
+    color: white;
+    padding: .1px 28px;
+    border-radius: 999px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: top 0.3s linear;
+}
+
+.card:hover .buttonUp {
+    top: 10px;
+    right: 10px;
+}
+
+.buttonGetty {
+  position: absolute;
+  bottom: -50px;
+  left: 10px;
+  background: rgb(239, 238, 238);
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: bottom 0.3s linear;
+}
+
+.card:hover .buttonGetty{
+    bottom: 20px; 
+}
+
+
+.card-footer {
+    position: absolute;
+    bottom: -50px;
+    right: 10px;
+    display: flex;
+    gap: 10px;
+    transition: bottom 0.3s linear;
+}
+
+.shere {
+    background: white;
+    border-radius: 50%;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.other {
+    background: white;
+    border-radius: 50%;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.card:hover .card-footer {
+    bottom: 20px;
+   
+}
